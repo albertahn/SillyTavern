@@ -23,7 +23,7 @@
         "rimraf": "^3.0.2",
         "sanitize-filename": "^1.6.3",
         "webp-converter": "2.3.2",
-        "ws": "^8.13.0"
+        "ws": "^8.23.0"
     },
     "overrides": {
         "parse-bmfont-xml": {
